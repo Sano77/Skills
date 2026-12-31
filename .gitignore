@@ -1,0 +1,5 @@
+# Secrets: all .env files and copies, incl. names with spaces (".env backup")
+.env
+.env*
+*.env*
+!.env.example
